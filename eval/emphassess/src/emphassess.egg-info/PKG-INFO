@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: emphassess
+Version: 0.1.0
+Author-email: Maureen de Seyssel <maureen.deseyssel@gmail.com>
+Requires-Python: <4,>=3.10
+Requires-Dist: numpy
+Requires-Dist: torch
+Requires-Dist: simalign
+Requires-Dist: transformers
+Requires-Dist: tqdm
+Requires-Dist: pandas
+Requires-Dist: librosa
+Requires-Dist: matplotlib
+Requires-Dist: whisperx @ git+https://github.com/m-bain/whisperx.git

@@ -1,0 +1,9 @@
+numpy
+torch
+simalign
+transformers
+tqdm
+pandas
+librosa
+matplotlib
+whisperx @ git+https://github.com/m-bain/whisperx.git

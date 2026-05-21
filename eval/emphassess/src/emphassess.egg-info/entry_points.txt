@@ -1,0 +1,3 @@
+[console_scripts]
+classify_emphasis = emphasis_classifier.scripts.infer_audio:main
+emphassess = evaluation_pipeline.scripts.evaluate:main
